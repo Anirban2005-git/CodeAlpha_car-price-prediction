@@ -1,0 +1,10 @@
+Column,Data_Type,Missing_Values,Unique_Values
+Car_Name,str,0,98
+Year,int64,0,16
+Selling_Price,float64,0,156
+Present_Price,float64,0,148
+Driven_kms,int64,0,206
+Fuel_Type,str,0,3
+Selling_type,str,0,2
+Transmission,str,0,2
+Owner,int64,0,3
